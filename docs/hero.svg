@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">
+<rect width="900" height="420" fill="#0b1220"/>
+<rect x="0" y="0" width="900" height="6" fill="#0ea5e9"/>
+<text x="40" y="58" font-size="26" font-weight="700" fill="#e6edf7">Xero MCP Safe</text>
+<text x="860" y="58" font-size="18" text-anchor="end" fill="#93a4bf">Claude, demo books</text>
+<rect x="604" y="90" width="256" height="56" rx="14" fill="#0ea5e9"/>
+<text x="624" y="126" font-size="22" font-weight="600" fill="#0b1220">Who owes us money?</text>
+<rect x="40" y="172" width="820" height="142" rx="14" fill="#162036" stroke="#0ea5e9" stroke-opacity="0.4"/>
+<text x="64" y="212" font-size="21" fill="#e6edf7"><tspan fill="#f97316" font-weight="700">$34,880</tspan><tspan> overdue across 5 invoices, chase plan ready.</tspan></text>
+<text x="64" y="246" font-size="21" fill="#e6edf7"><tspan>4 to chase, 1 on hold because a payment is pending.</tspan></text>
+<text x="64" y="280" font-size="21" fill="#e6edf7"><tspan>Oldest: Keilor Builders, </tspan><tspan fill="#f97316" font-weight="700">96 days late</tspan><tspan>. That one is a call for you.</tspan></text>
+<text x="40" y="388" font-size="18" fill="#93a4bf">Read-only by default. Drafts only, never approved.</text>
+<text x="860" y="388" font-size="18" text-anchor="end" fill="#0ea5e9" font-weight="600">gaps2gains.com</text>
+</svg>

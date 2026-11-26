@@ -1,0 +1,43 @@
+{
+  "name": "xero-mcp-safe",
+  "version": "0.1.0",
+  "description": "A safe-by-default MCP server for Xero: chase overdue invoices and turn jobs and supplier documents into DRAFT invoices and bills. Read-only unless you switch writes on.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && vitest run",
+    "start": "node dist/index.js",
+    "demo": "XERO_DEMO=1 node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "xero",
+    "accounting",
+    "claude",
+    "invoices",
+    "model-context-protocol",
+    "accounts-receivable",
+    "typescript"
+  ],
+  "author": "Gaps2Gains",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "bin": {
+    "xero-mcp-safe": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  }
+}
